@@ -1,7 +1,7 @@
 import { useRef, useState, useEffect } from "react";
 
 function useHover<T extends HTMLElement = HTMLElement>(): [
-    React.RefObject<T>,
+    React.RefObject<T | null>,
     boolean
 ] {
     const [value, setValue] = useState(false);
